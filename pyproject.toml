@@ -9,8 +9,11 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "beautifulsoup4>=4.15.0",
+    "openai>=3.69.1",
     "pandas>=3.1.2",
     "pyarrow>=26.0.1",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
     "requests>=2.34.2",
     "streamlit>=1.68.0",
 ]
