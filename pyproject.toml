@@ -8,6 +8,10 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "requests>=2.34.2",
     "streamlit>=1.68.0",
 ]
 
