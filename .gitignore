@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data (generated, never committed)
+data/raw/
+data/processed/
+
+# macOS
+.DS_Store
