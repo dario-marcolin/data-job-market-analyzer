@@ -1,0 +1,21 @@
+# Version control and local environments
+.git/
+.gitignore
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Secrets: never copied into the image
+.env
+
+# Generated data: rebuilt inside the image by the pipeline
+data/raw/
+data/processed/
+
+# Not needed at runtime
+notebooks/
+tests/
+images/
