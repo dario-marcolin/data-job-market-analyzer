@@ -73,10 +73,8 @@ def test_enrich_builds_both_tables(tmp_path):
         tmp_path / "post_skills.parquet",
     )
 
-    # One row per candidate, also the one without an LLM answer.
-    assert list(posts["post_id"]) == [1, 2, 3]
-    assert list(posts["has_llm_answer"]) == [True, True, False]
-    assert list(posts["is_data_role"]) == [True, False, False]
+    # Only data roles are kept: post 2 is not one, post 3 has no LLM answer.
+    assert list(posts["post_id"]) == [1]
 
     first = posts.iloc[0]
     assert first["company"] == "Acme"
@@ -86,10 +84,16 @@ def test_enrich_builds_both_tables(tmp_path):
     assert first["skill_count"] == 2
     assert first["year"] == 2019
 
-    # Empty company in the regex becomes a missing value, not "".
-    assert pd.isna(posts.iloc[1]["company"])
-    assert pd.isna(posts.iloc[1]["company_source"])
-
     # One row per skill, data roles only.
     assert list(post_skills["post_id"]) == [1, 1]
     assert list(post_skills["skill_raw"]) == ["Python", "SQL"]
+
+
+def test_empty_company_becomes_missing():
+    from data_job_market_analyzer.enrich import add_company
+
+    posts = pd.DataFrame({"hdr_company": ["Acme", " ", ""]})
+    result = add_company(posts)
+    assert result.loc[0, "company"] == "Acme"
+    assert result["company"].iloc[1:].isna().all()
+    assert result["company_source"].iloc[1:].isna().all()

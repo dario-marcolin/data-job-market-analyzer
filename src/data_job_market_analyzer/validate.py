@@ -289,6 +289,35 @@ def normalise_currency(currency: str | None) -> str | None:
     return CURRENCY_ALIASES.get(currency, currency)
 
 
+def check_salary_without_amount(
+    extraction: PostExtraction, issues: list[dict]
+) -> PostExtraction:
+    """Remove a currency or period that comes without any amount.
+
+    Sometimes the LLM fills the currency or the period ("year") but no
+    amount. Alone they mean nothing, and they would make the salary columns
+    look half filled, so we clear them.
+    """
+    if has_salary(extraction):
+        return extraction
+
+    has_leftovers = (
+        extraction.salary_currency is not None or extraction.salary_period is not None
+    )
+    if not has_leftovers:
+        return extraction
+
+    add_issue(
+        issues,
+        extraction.post_id,
+        "salary_without_amount",
+        "salary_min",
+        None,
+        "nulled",
+    )
+    return empty_salary(extraction)
+
+
 def check_salary_currency(
     extraction: PostExtraction, issues: list[dict]
 ) -> PostExtraction:
@@ -430,12 +459,14 @@ def apply_rules(
     """Run every rule, in order, on one extraction.
 
     The order matters: the countries are checked before the salary (the
-    currency can be taken from the country); then the currency (no currency,
+    currency can be taken from the country); then leftovers without an
+    amount, then the currency (no currency,
     no salary), then min/max/period, and only then the range check.
     """
     extraction = clean_lists(extraction)
     extraction = check_data_role(extraction, issues)
     extraction = check_country_codes(extraction, issues, valid_country_codes)
+    extraction = check_salary_without_amount(extraction, issues)
     extraction = check_salary_currency(extraction, issues)
     extraction = check_salary_bounds(extraction, issues)
     extraction = check_salary_range(extraction, issues)

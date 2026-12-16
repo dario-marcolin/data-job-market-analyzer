@@ -3,11 +3,11 @@
 This is the step that turns the LLM answers into the tables the analysis
 and the app use. It works in "tidy" form:
 
-- ``posts.parquet``: ONE ROW PER POST (all 20,966 candidates, with the
-  ``is_data_role`` flag; the analysis filters on it). Every field has one
-  value, already chosen: when the LLM found nothing but the regex of
-  Phase 1 did, the regex value is used, and a ``*_source`` column says
-  where the value comes from.
+- ``posts.parquet``: ONE ROW PER DATA-ROLE POST (the candidates the LLM
+  did not confirm are left out: they stay in extractions_validated.parquet,
+  which keeps the full record). Every field has one value, already chosen:
+  when the LLM found nothing but the regex of Phase 1 did, the regex value
+  is used, and a ``*_source`` column says where the value comes from.
 - ``post_skills.parquet``: ONE ROW PER POST AND SKILL. A post has many
   skills, and counting or comparing skills needs one row per skill. In
   Phase 4 this table gets a ``skill_canonical`` column.
@@ -204,7 +204,6 @@ POSTS_COLUMNS = [
     "year",
     "company",
     "company_source",
-    "is_data_role",
     "role_titles",
     "seniority",
     "remote_type",
@@ -218,7 +217,6 @@ POSTS_COLUMNS = [
     "usd_salary_min",
     "usd_salary_max",
     "skill_count",
-    "has_llm_answer",
     "validation_flags",
     "model",
     "prompt_version",
@@ -226,13 +224,24 @@ POSTS_COLUMNS = [
 
 
 def build_posts_table(posts: pd.DataFrame) -> pd.DataFrame:
-    """Finish ``posts``: list columns, year, skill count, column order."""
-    for column in ["role_titles", "seniority", "skills", "validation_flags"]:
-        posts[column] = posts[column].apply(as_list)
+    """Keep the data roles only, then list columns, year, skill count, order.
 
-    posts["year"] = posts["thread_month"].str[:4].astype(int)
-    posts["skill_count"] = posts["skills"].apply(len)
-    return posts[POSTS_COLUMNS]
+    List fields stay lists: an empty list means "the post does not state
+    any" (no country, no seniority...). Single fields use a missing value.
+    """
+    data_posts = posts[posts["is_data_role"]].copy()
+    logger.info(
+        "Kept %d data-role posts, left out %d non-data candidates",
+        len(data_posts),
+        len(posts) - len(data_posts),
+    )
+
+    for column in ["role_titles", "seniority", "skills", "validation_flags"]:
+        data_posts[column] = data_posts[column].apply(as_list)
+
+    data_posts["year"] = data_posts["thread_month"].str[:4].astype(int)
+    data_posts["skill_count"] = data_posts["skills"].apply(len)
+    return data_posts[POSTS_COLUMNS].reset_index(drop=True)
 
 
 def build_post_skills_table(posts: pd.DataFrame) -> pd.DataFrame:
@@ -277,13 +286,7 @@ def enrich(
     posts_table.to_parquet(posts_path, index=False)
     post_skills.to_parquet(post_skills_path, index=False)
 
-    data_post_count = int(posts_table["is_data_role"].sum())
-    logger.info(
-        "posts: %d rows (%d data roles) -> %s",
-        len(posts_table),
-        data_post_count,
-        posts_path,
-    )
+    logger.info("posts: %d data-role posts -> %s", len(posts_table), posts_path)
     logger.info(
         "post_skills: %d rows, %d distinct raw skills -> %s",
         len(post_skills),

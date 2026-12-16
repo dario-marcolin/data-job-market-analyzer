@@ -12,6 +12,7 @@ from data_job_market_analyzer.validate import (
     check_salary_bounds,
     check_salary_currency,
     check_salary_range,
+    check_salary_without_amount,
     clean_lists,
     keep_latest_records,
     unique_in_order,
@@ -137,6 +138,15 @@ def test_post_without_salary_is_not_flagged():
     extraction = check_salary_bounds(extraction, issues)
     extraction = check_salary_range(extraction, issues)
     assert issues == []
+
+
+def test_period_and_currency_without_amount_are_removed():
+    issues = []
+    extraction = make_extraction(salary_currency="EUR", salary_period="year")
+    result = check_salary_without_amount(extraction, issues)
+    assert result.salary_currency is None
+    assert result.salary_period is None
+    assert issues[0]["rule"] == "salary_without_amount"
 
 
 def test_single_salary_value_is_used_as_min_and_max():
