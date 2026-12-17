@@ -1,11 +1,15 @@
 """Phase 4: apply the skill dictionary and role families."""
 
+import logging
 import re
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-from data_job_market_analyzer.config import REFERENCE_DIR
+from data_job_market_analyzer.config import PROCESSED_DIR, REFERENCE_DIR
+
+logger = logging.getLogger(__name__)
 
 _STRIP_CHARS = " ,;:()[]{}\"'`*"
 
@@ -249,3 +253,157 @@ def refine_skill_dictionary(draft: pd.DataFrame, min_review_count: int = 5) -> p
         | ((df["category"] == "other") & frequent)
     )
     return df
+
+
+# ---------------------------------------------------------------------------
+# Apply the two reference tables to posts and post_skills (Phase 4 output)
+# ---------------------------------------------------------------------------
+SKILL_COLUMNS_ADDED = ["skill_variant", "skill_canonical", "category"]
+OTHER_FAMILY = "Other"
+
+
+def load_role_families() -> pd.DataFrame:
+    """Load data/reference/role_families.csv (role_title, role_family)."""
+    return pd.read_csv(REFERENCE_DIR / "role_families.csv")
+
+
+def add_canonical_skills(
+    post_skills: pd.DataFrame, dictionary: pd.DataFrame
+) -> pd.DataFrame:
+    """Add skill_variant, skill_canonical and category to post_skills.
+
+    Columns from an earlier run are dropped first, so running the step twice
+    gives the same table. Skills that are not in the dictionary keep a missing
+    value: we never guess them.
+    """
+    old_columns = [c for c in SKILL_COLUMNS_ADDED if c in post_skills.columns]
+    post_skills_without_old = post_skills.drop(columns=old_columns)
+    return apply_skill_dictionary(post_skills_without_old, dictionary)
+
+
+def families_of_one_post(title_families: pd.Series) -> list[str]:
+    """Sorted unique families of one post.
+
+    "Other" is kept only when no title of the post has a data family, so a
+    post hiring a "Data Engineer" and a "Software Engineer" is a Data Engineer
+    post, not a Data Engineer + Other post.
+    """
+    unique_families = sorted(set(title_families))
+    data_families = [f for f in unique_families if f != OTHER_FAMILY]
+    if data_families:
+        return data_families
+    return [OTHER_FAMILY]
+
+
+def family_from_rules(title: str) -> str:
+    """Family given by the keyword rules (first match in priority order), else "Other"."""
+    matching_families = rule_families(title)
+    if matching_families:
+        return matching_families[0]
+    return OTHER_FAMILY
+
+
+def apply_rules_to_unknown_titles(
+    labelled_titles: pd.DataFrame, families: pd.DataFrame
+) -> pd.DataFrame:
+    """Give titles missing from role_families.csv a family from the keyword rules.
+
+    role_families.csv only covers the most frequent titles. Without this step
+    every rarer title would be "Other", even "entry level data analyst".
+    Titles that are in the table keep the family of the table.
+    """
+    known_titles = set(families["role_title"].str.strip().str.lower())
+    title_keys = labelled_titles["role_title"].str.strip().str.lower()
+    is_unknown = ~title_keys.isin(known_titles)
+
+    result = labelled_titles.copy()
+    result.loc[is_unknown, "role_family"] = result.loc[is_unknown, "role_title"].map(
+        family_from_rules
+    )
+    return result
+
+
+def add_role_families(posts: pd.DataFrame, families: pd.DataFrame) -> pd.DataFrame:
+    """Add the list column role_families (one or more families per post).
+
+    Each title of the post gets its family from role_families.csv; titles not
+    in the table get it from the keyword rules, or "Other" if no rule matches.
+    Then the families are grouped by post.
+    """
+    posts_without_old = posts.drop(columns=["role_families"], errors="ignore")
+
+    post_titles = explode_titles(posts_without_old)  # one row per (post, title)
+    labelled_titles = apply_role_families(post_titles, families)
+    labelled_titles = apply_rules_to_unknown_titles(labelled_titles, families)
+    families_by_post = labelled_titles.groupby("post_id")["role_family"].apply(
+        families_of_one_post
+    )
+
+    def families_for(post_id: int) -> list[str]:
+        # A post without any title (not expected for data roles) is "Other".
+        return families_by_post.get(post_id, [OTHER_FAMILY])
+
+    result = posts_without_old.copy()
+    result["role_families"] = result["post_id"].map(families_for)
+    return result
+
+
+def skill_coverage(post_skills: pd.DataFrame) -> float:
+    """Share of post_skills rows that have a canonical skill."""
+    return 1 - unmapped_share(post_skills, "skill_canonical")
+
+
+def only_other_share(posts: pd.DataFrame) -> float:
+    """Share of posts whose only family is "Other"."""
+    is_only_other = posts["role_families"].map(lambda f: list(f) == [OTHER_FAMILY])
+    return float(is_only_other.mean()) if len(posts) else 0.0
+
+
+def normalize(
+    posts_path: Path,
+    post_skills_path: Path,
+    skills_dictionary_path: Path,
+    role_families_path: Path,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Add canonical skills and role families, then rewrite both Parquet files."""
+    posts = pd.read_parquet(posts_path)
+    post_skills = pd.read_parquet(post_skills_path)
+    dictionary = pd.read_csv(skills_dictionary_path)
+    families = pd.read_csv(role_families_path)
+
+    post_skills = add_canonical_skills(post_skills, dictionary)
+    posts = add_role_families(posts, families)
+
+    post_skills.to_parquet(post_skills_path, index=False)
+    posts.to_parquet(posts_path, index=False)
+
+    logger.info(
+        "post_skills: %d rows, %.1f%% with a canonical skill (%d canonical skills)",
+        len(post_skills),
+        100 * skill_coverage(post_skills),
+        post_skills["skill_canonical"].nunique(),
+    )
+    logger.info(
+        "posts: %d rows, %.1f%% only 'Other'",
+        len(posts),
+        100 * only_other_share(posts),
+    )
+    return posts, post_skills
+
+
+def main() -> None:
+    """Command-line entry point."""
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(name)s: %(message)s",
+    )
+    normalize(
+        posts_path=PROCESSED_DIR / "posts.parquet",
+        post_skills_path=PROCESSED_DIR / "post_skills.parquet",
+        skills_dictionary_path=REFERENCE_DIR / "skills_dictionary.csv",
+        role_families_path=REFERENCE_DIR / "role_families.csv",
+    )
+
+
+if __name__ == "__main__":
+    main()
