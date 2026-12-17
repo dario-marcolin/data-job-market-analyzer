@@ -99,3 +99,10 @@ LLM_SHUFFLE_SEED: int = 42
 # LLM, so parallel requests make the run much shorter. Keep 1 on the free
 # tier (15 requests per minute); use about 8 on a paid tier.
 LLM_WORKERS: int = int(os.environ.get("LLM_WORKERS", "1"))
+
+
+# Phase 3 settings (tune in notebooks/clustering.ipynb)
+EMBED_MODEL = "BAAI/bge-small-en-v1.5"  # 384 dims, ONNX via fastembed
+SKILL_DISTANCE_THRESHOLD = 0.15  # cosine distance; strict, spelling variants only
+TITLE_MIN_CLUSTER_SIZE = 8
+UMAP_SEED = 42

@@ -23,6 +23,28 @@ def clean_skill_string(raw: str) -> str:
     return text
 
 
+def explode_titles(posts: pd.DataFrame) -> pd.DataFrame:
+    """Return one row per (post_id, role_title) from the `role_titles` list column.
+
+    Real data stores several titles per post (list / numpy array in Parquet). Titles
+    are lowercased and whitespace-collapsed. Falls back to a plain `role_title` column.
+    """
+    if "role_titles" in posts.columns:
+        def as_list(value: object) -> list[str]:
+            if value is None or isinstance(value, float):  # None or NaN
+                return []
+            if isinstance(value, str):
+                return [value]
+            return [str(v) for v in value if v is not None]
+
+        df = posts[["post_id"]].assign(role_title=posts["role_titles"].map(as_list)).explode("role_title")
+    else:
+        df = posts[["post_id", "role_title"]].copy()
+    df = df.dropna(subset=["role_title"])
+    df["role_title"] = df["role_title"].astype(str).str.lower().str.split().str.join(" ")
+    return df[df["role_title"] != ""].drop_duplicates().reset_index(drop=True)
+
+
 def load_skill_dictionary() -> pd.DataFrame:
     """Load data/reference/skills_dictionary.csv (variant, canonical, category)."""
     return pd.read_csv(REFERENCE_DIR / "skills_dictionary.csv")
@@ -40,7 +62,10 @@ def apply_skill_dictionary(post_skills: pd.DataFrame, dictionary: pd.DataFrame) 
 
 
 def apply_role_families(posts: pd.DataFrame, families: pd.DataFrame) -> pd.DataFrame:
-    """Assign role_family from role_title; unmatched posts become 'Other'."""
+    """Assign role_family from role_title; unmatched rows become 'Other'.
+
+    Expects one row per (post, title): pass the output of `explode_titles`.
+    """
     df = posts.copy()
     df["_title_key"] = df["role_title"].fillna("").str.strip().str.lower()
     fam = families.assign(_title_key=families["role_title"].str.strip().str.lower())
