@@ -6,7 +6,7 @@ from functools import lru_cache
 import numpy as np
 from fastembed import TextEmbedding
 
-from jobmarket.config import EMBED_MODEL
+from data_job_market_analyzer.config import EMBED_MODEL
 
 logger = logging.getLogger(__name__)
 

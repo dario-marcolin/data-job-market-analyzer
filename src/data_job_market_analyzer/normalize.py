@@ -5,7 +5,7 @@ import re
 import numpy as np
 import pandas as pd
 
-from jobmarket.config import REFERENCE_DIR
+from data_job_market_analyzer.config import REFERENCE_DIR
 
 _STRIP_CHARS = " ,;:()[]{}\"'`*"
 

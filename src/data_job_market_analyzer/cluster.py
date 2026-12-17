@@ -7,14 +7,14 @@ import pandas as pd
 import umap
 from sklearn.cluster import HDBSCAN, AgglomerativeClustering
 
-from data_job_market_analyzer.config3 import (
+from data_job_market_analyzer.config import (
     PROCESSED_DIR,
     SKILL_DISTANCE_THRESHOLD,
     TITLE_MIN_CLUSTER_SIZE,
     UMAP_SEED,
 )
 from data_job_market_analyzer.embed import embed_texts
-from data_job_market_analyzer.normalize3 import clean_skill_string, explode_titles
+from data_job_market_analyzer.normalize import clean_skill_string, explode_titles
 
 logger = logging.getLogger(__name__)
 
