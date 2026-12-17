@@ -1,0 +1,1199 @@
+skill_variant,skill_canonical,category
+c/c++,c++,language
+ai/ml,machine learning,ml concept
+data crawling/processing,data crawling,data tool
+statistical learning,machine learning,ml concept
+data,data,other
+syntactic and semantic analysis,semantic analysis,ml concept
+api,api,web framework
+yarn,yarn,other
+javascript/typescript,javascript,language
+map/reduce,mapreduce,data tool
+data pipeline,data pipeline,data tool
+ruby/rails,rails,web framework
+react/react-native,react native,web framework
+physics-informed neural networks,physics-informed neural networks,ml concept
+python ml/data science stack,python,language
+google dataflow/beam,dataflow,data tool
+python/django,django,web framework
+large-scale data processing,large-scale data processing,data tool
+ai/ml nlp,nlp,ml concept
+react/redux,redux,web framework
+streaming,streaming,data tool
+dataflow/beam,dataflow,data tool
+graph,graph,ml concept
+search/retrieval systems,information retrieval,ml concept
+ml/ai,machine learning,ml concept
+ml/nlp,nlp,ml concept
+hadoop/spark,hadoop,data tool
+ranking/matching algorithms,ranking,ml concept
+bayesian,bayesian,ml concept
+rest api,rest api,web framework
+knowledge graph,knowledge graph,ml concept
+data crawling,data crawling,data tool
+language model,llm,ml concept
+transformer,transformers,ml library
+python,python,language
+machine learning,machine learning,ml concept
+aws,aws,cloud
+spark,spark,data tool
+react,react,web framework
+deep learning,deep learning,ml concept
+computer vision,computer vision,ml concept
+java,java,language
+nlp,nlp,ml concept
+docker,docker,devops
+sql,sql,language
+scala,scala,language
+c++,c++,language
+kubernetes,kubernetes,devops
+postgres,postgresql,database
+typescript,typescript,language
+go,go,language
+tensorflow,tensorflow,deep learning framework
+kafka,kafka,data tool
+postgresql,postgresql,database
+r,r,language
+javascript,javascript,language
+ml,machine learning,ml concept
+ai,ai,ml concept
+hadoop,hadoop,data tool
+pytorch,pytorch,deep learning framework
+redis,redis,database
+pandas,pandas,data tool
+llms,llm,ml concept
+elasticsearch,elasticsearch,database
+django,django,web framework
+terraform,terraform,devops
+airflow,airflow,data tool
+numpy,numpy,data tool
+natural language processing,nlp,ml concept
+gcp,gcp,cloud
+rust,rust,language
+linux,linux,os
+cassandra,cassandra,database
+data science,data science,ml concept
+clojure,clojure,language
+mongodb,mongodb,database
+node.js,node.js,language
+mysql,mysql,database
+redshift,redshift,database
+golang,go,language
+scikit-learn,scikit-learn,ml library
+flask,flask,web framework
+llm,llm,ml concept
+statistics,statistics,ml concept
+ruby,ruby,language
+node,node.js,language
+data mining,data mining,ml concept
+bigquery,bigquery,database
+big data,big data,data tool
+c,c,language
+keras,keras,deep learning framework
+snowflake,snowflake,database
+redux,redux,web framework
+cuda,cuda,systems
+hive,hive,data tool
+etl,etl,data tool
+rails,rails,web framework
+azure,azure,cloud
+dbt,dbt,data tool
+git,git,devops
+graphql,graphql,web framework
+rag,rag,ml concept
+scipy,scipy,data tool
+ansible,ansible,devops
+artificial intelligence,ai,ml concept
+reinforcement learning,reinforcement learning,ml concept
+fastapi,fastapi,web framework
+k8s,kubernetes,devops
+data engineering,data engineering,ml concept
+transformers,transformers,ml library
+ruby on rails,rails,web framework
+kotlin,kotlin,language
+rabbitmq,rabbitmq,data tool
+robotics,robotics,domain
+hbase,hbase,database
+speech recognition,speech recognition,ml concept
+apache spark,spark,data tool
+algorithm design,algorithm design,ml concept
+nodejs,node.js,language
+search,search,ml concept
+image processing,image processing,ml concept
+slam,slam,ml concept
+react.js,react,web framework
+celery,celery,data tool
+distributed systems,distributed systems,systems
+google cloud platform,gcp,cloud
+c#,c#,language
+php,php,language
+generative ai,generative ai,ml concept
+tableau,tableau,bi tool
+natural language,nlp,ml concept
+haskell,haskell,language
+matplotlib,matplotlib,data tool
+react native,react native,web framework
+opencv,opencv,ml library
+data modeling,data modeling,ml concept
+nosql,nosql,database
+theano,theano,deep learning framework
+information retrieval,information retrieval,ml concept
+nginx,nginx,devops
+classification,classification,ml concept
+jenkins,jenkins,devops
+zookeeper,zookeeper,data tool
+angular,angular,web framework
+bokeh,bokeh,data tool
+data analysis,data analysis,ml concept
+google cloud,gcp,cloud
+matlab,matlab,language
+mlops,mlops,ml concept
+looker,looker,bi tool
+julia,julia,language
+nix,nix,os
+python 3,python,language
+mesos,mesos,data tool
+clickhouse,clickhouse,database
+neural networks,neural networks,ml concept
+d3,d3.js,data tool
+sklearn,scikit-learn,ml library
+next.js,next.js,web framework
+storm,storm,data tool
+bash,bash,language
+s3,s3,cloud
+kinesis,kinesis,cloud
+analytics,analytics,ml concept
+algorithms,algorithm design,ml concept
+angularjs,angular,web framework
+js,javascript,language
+vertica,vertica,database
+recommendations,recommender systems,ml concept
+swift,swift,language
+data pipelines,data pipeline,data tool
+pyspark,spark,data tool
+predictive modeling,predictive modeling,ml concept
+dynamodb,dynamodb,database
+jupyter,jupyter,data tool
+langchain,langchain,ml library
+math,math,ml concept
+webgl,webgl,systems
+lambda,lambda,cloud
+genai,generative ai,ml concept
+grpc,grpc,web framework
+xgboost,xgboost,ml library
+flink,flink,data tool
+emr,emr,cloud
+presto,presto,data tool
+large language models,llm,ml concept
+photogrammetry,photogrammetry,domain
+postgis,postgis,database
+elastic search,elasticsearch,database
+mongo,mongodb,database
+neo4j,neo4j,database
+nltk,nltk,ml library
+stats,statistics,ml concept
+databricks,databricks,data tool
+ranking,ranking,ml concept
+unix,unix,os
+mathematics,math,ml concept
+oracle,oracle,database
+solr,solr,database
+devops,devops,devops
+statistical machine learning,machine learning,ml concept
+cv,computer vision,ml concept
+geomatics,geomatics,domain
+excel,excel,data tool
+data visualization,data visualization,data tool
+asr,asr,ml concept
+apache beam,apache beam,data tool
+erlang,erlang,language
+heroku,heroku,cloud
+caffe,caffe,deep learning framework
+perception,perception,ml concept
+computational biology,computational biology,domain
+prometheus,prometheus,devops
+opencl,opencl,systems
+sas,sas,language
+hpc,hpc,systems
+signal processing,signal processing,ml concept
+spacy,spacy,ml library
+bioinformatics,bioinformatics,domain
+sql server,sql server,database
+akka,akka,systems
+recommender systems,recommender systems,ml concept
+linear algebra,linear algebra,ml concept
+gpu,gpu,systems
+d3.js,d3.js,data tool
+huggingface transformers,huggingface transformers,ml library
+perl,perl,language
+haproxy,haproxy,devops
+mapreduce,mapreduce,data tool
+ml models,machine learning,ml concept
+druid,druid,data tool
+hdfs,hadoop,data tool
+optimization,optimization,ml concept
+reactjs,react,web framework
+clojurescript,clojure,language
+ci/cd,ci/cd,devops
+ecs,ecs,cloud
+knowledge graphs,knowledge graph,ml concept
+physics,physics,domain
+express,express,web framework
+dagster,dagster,data tool
+lucene,lucene,database
+information extraction,information extraction,ml concept
+stream processing,stream processing,data tool
+langgraph,langgraph,ml library
+natural language understanding,nlp,ml concept
+ec2,ec2,cloud
+openai,openai,ml library
+graphs,graph,ml concept
+elixir,elixir,language
+embedded systems,embedded systems,systems
+opengl,opengl,systems
+plotly,plotly,data tool
+statistical methods,machine learning,ml concept
+embeddings,embedding,ml concept
+gpus,gpu,systems
+ios,ios,os
+3d reconstruction,3d reconstruction,ml concept
+3d,3d,domain
+dash,dash,data tool
+apache airflow,airflow,data tool
+gitlab,gitlab,devops
+python3,python,language
+modeling,modeling,ml concept
+statistical analysis,data analysis,ml concept
+etl pipelines,etl,data tool
+fine-tuning,fine tuning,ml concept
+online learning,online learning,ml concept
+machine-learning,machine learning,ml concept
+vue,vue,web framework
+apis,api,web framework
+webpack,webpack,web framework
+scikit learn,scikit-learn,ml library
+android,android,os
+vue.js,vue,web framework
+prompt engineering,prompt engineering,ml concept
+dataflow,dataflow,data tool
+influxdb,influxdb,database
+ros,ros,systems
+torch,pytorch,deep learning framework
+rest,rest,web framework
+elm,elm,language
+evals,evals,ml concept
+llm apis,llm,ml concept
+predictive analytics,predictive analytics,ml concept
+ipython,ipython,data tool
+css,css,language
+spring boot,spring boot,web framework
+recommendation systems,recommender systems,ml concept
+agents,agent,ml concept
+machine learning models,machine learning,ml concept
+jvm,jvm,language
+webassembly,webassembly,web framework
+cs,computer science,domain
+statistical learning theory,statistical learning theory,ml concept
+vision,perception,ml concept
+dask,dask,data tool
+fivetran,fivetran,data tool
+chef,chef,devops
+impala,impala,database
+amazon web services,amazon web services,cloud
+sqlalchemy,sqlalchemy,database
+genomics,genomics,domain
+web scraping,web scraping,data tool
+html,html,language
+database scaling,database scaling,systems
+kubeflow,kubeflow,ml library
+rds,rds,database
+ai agents,ai agent,ml concept
+github,github,devops
+data warehousing,data warehousing,data tool
+time series analysis,time series analysis,ml concept
+databases,database,database
+sass,sas,language
+machine learning algorithms,machine learning,ml concept
+deep neural networks,deep learning,ml concept
+spark streaming,spark streaming,ml library
+statistical modeling,machine learning,ml concept
+regression,regression,ml concept
+distributed computing,distributed systems,systems
+visualization,data visualization,data tool
+sagemaker,sagemaker,cloud
+analysis,data analysis,ml concept
+gpt,gpt,ml library
+google bigquery,bigquery,database
+3d computer vision,3d vision,ml concept
+puppet,puppet,devops
+microservices,microservices,systems
+graphics,graphics,domain
+probabilistic programming,probabilistic programming,ml concept
+machine vision,computer vision,ml concept
+es6,javascript,language
+data analytics,analytics,ml concept
+data structures,data structures,ml concept
+simulation,simulation,ml concept
+apache hadoop,hadoop,data tool
+python scientific stack,python,language
+apache kafka,kafka,data tool
+web crawling,data crawling,data tool
+computer science,computer science,domain
+aws lambda,lambda,cloud
+vector databases,vector database,database
+hugging face,hugging face,ml library
+transformer models,transformers,ml library
+graph databases,graph database,database
+beam,apache beam,data tool
+cnns,cnn,ml concept
+feature extraction,feature extraction,ml concept
+rest apis,rest api,web framework
+gpu programming,gpu,systems
+bayesian statistics,bayesian,ml concept
+nextjs,next.js,web framework
+semantic analysis,semantic analysis,ml concept
+ocr,ocr,ml concept
+convex optimization,convex optimization,ml concept
+big query,bigquery,database
+data lake,data lake,data tool
+ai models,machine learning,ml concept
+agentic ai,agentic ai,ml concept
+jupyter notebooks,jupyter notebook,data tool
+predictive models,predictive modeling,ml concept
+generative models,generative ai,ml concept
+cnn,cnn,ml concept
+react-native,react native,web framework
+aws redshift,redshift,database
+natural language processing (nlp,nlp,ml concept
+computer graphics,graphics,domain
+multi-agent systems,multi-agent systems,ml concept
+speech-to-text,speech-to-text,ml concept
+computational biochemistry,computational biology,domain
+postgres db,postgresql,database
+physics-informed neural networks (pinn,physics-informed neural networks,ml concept
+aws services,aws,cloud
+gan,gan,ml concept
+google cloud platform (gcp,gcp,cloud
+streaming technologies,streaming,data tool
+deep-learning,deep learning,ml concept
+ml system design,ml engineering,ml concept
+computational genomics,computational biology,domain
+pydata stack,pydata,data tool
+vuejs,vue,web framework
+retrieval,information retrieval,ml concept
+kdb+/q,kdb+/q,database
+pydata,pydata,data tool
+graph neural networks,graph neural networks,ml concept
+bayesian methods,bayesian,ml concept
+gans,gan,ml concept
+inference,inference,ml concept
+simulations,simulation,ml concept
+scikit,scikit-learn,ml library
+amazon redshift,redshift,database
+ember,ember,web framework
+ember.js,ember,web framework
+apache solr,solr,database
+probabilistic modeling,probabilistic programming,ml concept
+language models,llm,ml concept
+postgres sql,postgresql,database
+big data processing,big data,data tool
+llm integration,llm,ml concept
+physics informed neural networks (pinn,physics-informed neural networks,ml concept
+spark ml,spark,data tool
+statistical models,machine learning,ml concept
+speech,speech-to-text,ml concept
+ml systems,ml engineering,ml concept
+object detection,object detection,ml concept
+js(react,react,web framework
+lambdas,lambda,cloud
+probabilistic machine learning,probabilistic programming,ml concept
+unsupervised learning,unsupervised learning,ml concept
+spark 2,spark,data tool
+data models,data modeling,ml concept
+bayesian inference,bayesian,ml concept
+amazon aws,aws,cloud
+gitlab ci,gitlab,devops
+agentic systems,agentic ai,ml concept
+apache flink,flink,data tool
+classification algorithms,machine learning,ml concept
+kdb,kdb+/q,database
+mssql,sql server,database
+big data analytics,big data,data tool
+bayesian machine learning,probabilistic programming,ml concept
+vector dbs,vector database,database
+computer vision algorithms,computer vision,ml concept
+mathematical optimization,optimization,ml concept
+aws ec2,ec2,cloud
+fine-tuning models,fine tuning,ml concept
+streaming systems,streaming,data tool
+streaming infrastructure,streaming,data tool
+relational databases,database,database
+knowledge extraction,information extraction,ml concept
+llm's,llm,ml concept
+graph dbs,graph database,database
+data modelling,data modeling,ml concept
+gpgpu,gpu,systems
+data warehouse,data warehousing,data tool
+real-time image processing,image processing,ml concept
+online machine learning,machine learning,ml concept
+timeseries data,time series analysis,ml concept
+micro-services,microservices,systems
+statistical modelling,machine learning,ml concept
+map-reduce,mapreduce,data tool
+deep reinforcement learning,reinforcement learning,ml concept
+ml algorithms,machine learning,ml concept
+k8,kubernetes,devops
+nosql databases,nosql,database
+hugging face transformers,huggingface transformers,ml library
+bayesian approaches,bayesian,ml concept
+huggingface,hugging face,ml library
+clickhouse sql,clickhouse,database
+quantitative analysis,data analysis,ml concept
+large scale data modeling,large-scale data processing,data tool
+visualization tools,data visualization,data tool
+text classification,classification,ml concept
+llm integrations,llm,ml concept
+streaming tech,streaming,data tool
+scraping,web scraping,data tool
+recommendation,recommender systems,ml concept
+algorithm development,algorithm design,ml concept
+unsupervised machine learning,unsupervised learning,ml concept
+ml engineering,ml engineering,ml concept
+stanford nlp,nlp,ml concept
+aws kinesis,kinesis,cloud
+jupyter notebook,jupyter notebook,data tool
+agent-based simulation,multi-agent systems,ml concept
+transformer model,transformers,ml library
+optimization methods,optimization,ml concept
+language modeling,llm,ml concept
+recommendation engines,recommender systems,ml concept
+bayesian systems,bayesian,ml concept
+natural language generation,nlp,ml concept
+caffe2,caffe,deep learning framework
+node js,node.js,language
+llm systems,llm,ml concept
+convex optimizers,convex optimization,ml concept
+fine-tuning algorithms,fine tuning,ml concept
+lambda architecture,lambda,cloud
+automatic speech recognition,speech recognition,ml concept
+deep learning models,deep learning,ml concept
+time series,time series analysis,ml concept
+jupyter/notebook,jupyter notebook,data tool
+aws sagemaker,sagemaker,cloud
+model predictive control,predictive modeling,ml concept
+ai/ml infrastructure,machine learning,ml concept
+big data analysis,big data,data tool
+react+javascript,react,web framework
+ros2,ros,systems
+digital signal processing,signal processing,ml concept
+ml/dl,machine learning,ml concept
+react/typescript,typescript,language
+feature selection,feature selection,ml concept
+neural network,neural networks,ml concept
+numpy/scipy,numpy,data tool
+python data science stack,python,language
+3d object classification,object detection,ml concept
+recommendation technology,recommender systems,ml concept
+spark/hadoop,hadoop,data tool
+transformer based ocrs,ocr,ml concept
+api design,api,web framework
+computational chemistry,computational biology,domain
+numerical optimization,optimization,ml concept
+tensorflow ii,tensorflow,deep learning framework
+neural nets,neural networks,ml concept
+graph neural network,graph neural networks,ml concept
+ms sql server,sql server,database
+machine learning techniques,machine learning,ml concept
+modelling,modeling,ml concept
+surface reconstruction,3d reconstruction,ml concept
+microsoft azure,azure,cloud
+stream processing systems,stream processing,data tool
+predictive algorithms,predictive modeling,ml concept
+recommender system,recommender systems,ml concept
+time series analytics,time series analysis,ml concept
+openai api,openai,ml library
+go (golang,go,language
+approximation algorithms,algorithm design,ml concept
+information extraction and filtering,information extraction,ml concept
+recommenders,recommender systems,ml concept
+sql databases,database,database
+influx,influxdb,database
+webgl/opengl,webgl,systems
+3d graphics,3d,domain
+map reduce,mapreduce,data tool
+web-crawling,data crawling,data tool
+statistical algorithms,machine learning,ml concept
+humanoid robots,robotics,domain
+text-to-speech,speech-to-text,ml concept
+opencl/cuda,opencl,systems
+puppeteer,puppet,devops
+bioinformatics tools,bioinformatics,domain
+statistical learning techniques,machine learning,ml concept
+statistical machine-learning,machine learning,ml concept
+machine learning tools,machine learning,ml concept
+automated machine learning,machine learning,ml concept
+q/kdb+,kdb+/q,database
+learning algorithms,machine learning,ml concept
+jvm language,jvm,language
+looker studio,looker,bi tool
+data-mining,data mining,ml concept
+time-series analysis,time series analysis,ml concept
+ai/ml techniques,machine learning,ml concept
+deep neural network architectures,deep learning,ml concept
+natural language technology,nlp,ml concept
+python 3.8,python,language
+python 3.6,python,language
+es6+,javascript,language
+deep neural network,deep learning,ml concept
+computer-vision,computer vision,ml concept
+bayesian modeling,bayesian,ml concept
+analytics pipelines,data pipeline,data tool
+postgressql,postgresql,database
+postgres/mysql,postgresql,database
+data pipeline tools,data pipeline,data tool
+large-scale data analysis,large-scale data processing,data tool
+information retrieval systems,information retrieval,ml concept
+machine learning (ml,machine learning,ml concept
+datalake,data lake,data tool
+azure data lake analytics,data lake,data tool
+semantic embeddings,embedding,ml concept
+word embeddings,embedding,ml concept
+react native/expo,react native,web framework
+gpu's,gpu,systems
+google dataflow,dataflow,data tool
+probabilistic) machine learning,probabilistic programming,ml concept
+optimization algorithms,optimization,ml concept
+llm application development,llm,ml concept
+ai/llm,ai/llm,ml concept
+ai/llms,ai/llm,ml concept
+ai/llm apis,ai/llm,ml concept
+probabilistic methods,probabilistic programming,ml concept
+probabilistic graphical models,probabilistic programming,ml concept
+ci/cd tools,ci/cd,devops
+data visualisation,data visualization,data tool
+computer visualization,data visualization,data tool
+interactive data visualization,data visualization,data tool
+online/interactive learning,online learning,ml concept
+flask/fastapi,fastapi,web framework
+inference methods,inference,ml concept
+genomic,genomics,domain
+speech to text,speech-to-text,ml concept
+generative ai/ml,generative ai,ml concept
+graph database,graph database,database
+microsoft sql server,sql server,database
+ms-sql,sql server,database
+azure devops,devops,devops
+physics informed machine learning,physics-informed neural networks,ml concept
+lucene/solr,lucene,database
+document classification,classification,ml concept
+algorithms development,algorithm design,ml concept
+hadoop/hive/presto/spark,hadoop,data tool
+restful apis,rest api,web framework
+algorithm,algorithm design,ml concept
+ai platform,ai,ml concept
+fine tuning,fine tuning,ml concept
+restful api,rest api,web framework
+supervised and unsupervised learning,unsupervised learning,ml concept
+springboot,spring boot,web framework
+python/scala,scala,language
+hpc infra,hpc,systems
+genomic data analysis,genomics,domain
+google kubernetes engine,kubernetes,devops
+d3 data visualization,data visualization,data tool
+data lakes,data lake,data tool
+web,html,language
+scikitlearn,scikit-learn,ml library
+embedding-based search,embedding,ml concept
+word embedding,embedding,ml concept
+react js,react,web framework
+hadoop streaming,hadoop streaming,ml library
+t-sql,sql,language
+retrieval systems,information retrieval,ml concept
+natural language generation (nlg,nlp,ml concept
+natural language understanding (nlu,nlp,ml concept
+natural language systems,nlp,ml concept
+predictive modelling,predictive modeling,ml concept
+hadoop/mapreduce,mapreduce,data tool
+python 3.6+,python,language
+gitlab ci/cd,gitlab,devops
+large language model,llm,ml concept
+large-scale language models,llm,ml concept
+traditional ai/ml,machine learning,ml concept
+ai/ml workloads,machine learning,ml concept
+linux/*nix,nix,os
+models,modeling,ml concept
+go microservices,microservices,systems
+data warehouses,data warehousing,data tool
+production ml systems,machine learning,ml concept
+c#/.net,c#,language
+statistical computing,machine learning,ml concept
+react / redux,redux,web framework
+signal and image processing,signal processing,ml concept
+elastic map reduce,mapreduce,data tool
+recognition algorithms,machine learning,ml concept
+statistical techniques,machine learning,ml concept
+etl systems,etl,data tool
+etl workflows,etl,data tool
+etl processes,etl,data tool
+rails/ruby,rails,web framework
+neural-network models,neural networks,ml concept
+postgres/postgis,postgresql,database
+time series databases,time series analysis,ml concept
+time-series data analysis,time series analysis,ml concept
+3d imaging,3d vision,ml concept
+3d cameras,3d vision,ml concept
+graph data,graph,ml concept
+computer vision systems,computer vision,ml concept
+embedded vision algorithms,computer vision,ml concept
+sql/nosql,nosql,database
+data mining algorithms,data mining,ml concept
+data analysis/mining,data mining,ml concept
+graph neural nets,graph neural networks,ml concept
+graph ai,graph neural networks,ml concept
+machine learning engineering,machine learning,ml concept
+supervised machine learning,machine learning,ml concept
+machine learning systems,machine learning,ml concept
+statistical machine learning models,machine learning,ml concept
+kdb+,kdb+/q,database
+c & c++,c++,language
+jupyterhub,jupyter,data tool
+solr/lucene,lucene,database
+bayesian regression,bayesian,ml concept
+agentic capabilities,agentic ai,ml concept
+py)torch,pytorch,deep learning framework
+llm/ai infrastructure,ai/llm,ml concept
+ai/llm integrations,ai/llm,ml concept
+ai/llm agents,ai/llm,ml concept
+optimization mathematics,optimization,ml concept
+llm api,llm,ml concept
+llm development,llm,ml concept
+agentic ai systems,agentic ai,ml concept
+dl transformer networks,transformers,ml library
+databricks/spark,databricks,data tool
+transformer-based models,transformers,ml library
+generative ml,generative ai,ml concept
+generative language,generative ai,ml concept
+rdf based graph database,graph database,database
+text to speech,speech-to-text,ml concept
+physics equations,physics,domain
+photographic image processing,image processing,ml concept
+vector db,vector database,database
+vector-db,vector database,database
+vector database,vector database,database
+ml-engineering,ml engineering,ml concept
+express.js,express,web framework
+ai / ml nlp,nlp,ml concept
+statistical and semantic nlp,nlp,ml concept
+nlp techniques,nlp,ml concept
+big data technologies,big data,data tool
+big data tools,big data,data tool
+ms excel,excel,data tool
+large scale data pipelines,data pipeline,data tool
+data engineering pipelines,data pipeline,data tool
+big data pipelines,data pipeline,data tool
+data processing pipelines,data pipeline,data tool
+object recognition/detection,object detection,ml concept
+object recognition,object detection,ml concept
+agent,agent,ml concept
+amazon-web-services,amazon web services,cloud
+rags,rag,ml concept
+inference optimization,inference,ml concept
+snowflake db,snowflake,database
+gpu infra,gpu,systems
+gpgpu programming,gpu,systems
+gpu’s,gpu,systems
+gpu computing,gpu,systems
+probabilistic computations,probabilistic programming,ml concept
+agent-based systems,multi-agent systems,ml concept
+php 8,php,language
+go/golang,go,language
+algorithmic research,algorithm design,ml concept
+algorithms research,algorithm design,ml concept
+hadoop/hive,hadoop,data tool
+hadoop ecosystem,hadoop,data tool
+hadoop 2.0,hadoop,data tool
+vue 2.0,vue,web framework
+unix shell,unix,os
+video streaming,streaming,data tool
+heroku/aws,heroku,cloud
+backend typescript,typescript,language
+microsoft excel,excel,data tool
+restful,rest,web framework
+big-data,big data,data tool
+gpu workflows,gpu,systems
+gpu orchestration,gpu,systems
+gp-gpu,gpu,systems
+gpu architecture,gpu,systems
+learning to rank,ranking,ml concept
+ranking algorithms,ranking,ml concept
+ranking systems,ranking,ml concept
+probabilistic programming language,probabilistic programming,ml concept
+probabilistic ml,probabilistic programming,ml concept
+probabilistic inference,probabilistic programming,ml concept
+distributed probabilistic inference,probabilistic programming,ml concept
+probabilistic reasoning,probabilistic programming,ml concept
+generative probabilistic models,probabilistic programming,ml concept
+bayesian/probabilistic programmer,probabilistic programming,ml concept
+airflow-apache,airflow,data tool
+ai engineering,ai,ml concept
+postgre,postgresql,database
+c++/cli,c++,language
+production lifecycle of ml models,machine learning,ml concept
+large scale web crawling,data crawling,data tool
+jupyerhub,jupyter,data tool
+time-series,time series analysis,ml concept
+time-series modeling,time series analysis,ml concept
+data and time-series analysis,time series analysis,ml concept
+time series data,time series analysis,ml concept
+time series modeling,time series analysis,ml concept
+timeseries,time series analysis,ml concept
+time-series data,time series analysis,ml concept
+time-series data management,time series analysis,ml concept
+generative-ai,generative ai,ml concept
+generative ai models,generative ai,ml concept
+data warehousing concepts,data warehousing,data tool
+aws data warehousing,data warehousing,data tool
+ds/ml models,machine learning,ml concept
+ml model management,machine learning,ml concept
+ml model execution,machine learning,ml concept
+productionizing ml models,machine learning,ml concept
+assistant system prompt engineering,prompt engineering,ml concept
+prompt-engineering,prompt engineering,ml concept
+terraform/aws,terraform,devops
+neural network models,neural networks,ml concept
+neural network analysis,neural networks,ml concept
+sql/postgresql,postgresql,database
+postgresql/postgis,postgresql,database
+postgresql python,postgresql,database
+postgresql/mysql,postgresql,database
+postgre)sql,postgresql,database
+web/api scraping,web scraping,data tool
+data scraping,web scraping,data tool
+web scraper,web scraping,data tool
+retrieval technologies,information retrieval,ml concept
+data retrieval,information retrieval,ml concept
+unsupervised neural networks,unsupervised learning,ml concept
+weakly supervised / unsupervised learning algorithms,unsupervised learning,ml concept
+supervised/unsupervised learning,unsupervised learning,ml concept
+unsupervised machine learning algorithms,unsupervised learning,ml concept
+supervised and unsupervised approach,unsupervised learning,ml concept
+unsupervised ml,unsupervised learning,ml concept
+swift/kotlin,kotlin,language
+micro services,microservices,systems
+node microservices,microservices,systems
+modern data warehouses,data warehousing,data tool
+data warehouse architecture,data warehousing,data tool
+recommendation tool,recommender systems,ml concept
+recommendation techniques,recommender systems,ml concept
+recommender engines,recommender systems,ml concept
+recommendation algorithms,recommender systems,ml concept
+unsupervised algorithms,unsupervised learning,ml concept
+spring boot/java,spring boot,web framework
+java spring boot,spring boot,web framework
+spring boot 2,spring boot,web framework
+java/springboot,spring boot,web framework
+google (gcp,gcp,cloud
+gcp ecosystem,gcp,cloud
+audio recognition,speech recognition,ml concept
+aws ecs,ecs,cloud
+automated web scraping,web scraping,data tool
+web scraping tools,web scraping,data tool
+internet scraping,web scraping,data tool
+angular.js,angular,web framework
+angular js,angular,web framework
+aws dynamodb,dynamodb,database
+graph algorithms,algorithm design,ml concept
+computational algorithms,algorithm design,ml concept
+deep agents,ai agent,ml concept
+ai agent,ai agent,ml concept
+custom ai agents,ai agent,ml concept
+agent ai,ai agent,ml concept
+ai sdk,ai,ml concept
+android systems,android,os
+rest interfaces,rest api,web framework
+rest api's,rest api,web framework
+python/pyspark,spark,data tool
+maths,math,ml concept
+recommendations systems,recommender systems,ml concept
+elixir/erlang,erlang,language
+cassandra/hbase,hbase,database
+clojure[script,clojure,language
+clojurejs,clojure,language
+visualisation techniques,data visualization,data tool
+complex data visualization,data visualization,data tool
+visualizations,data visualization,data tool
+visualization algorithms,data visualization,data tool
+3d visualisation,data visualization,data tool
+elasticsearch (es,elasticsearch,database
+online learning methods,online learning,ml concept
+online learning models,online learning,ml concept
+model fine-tuning,fine tuning,ml concept
+langchain/langgraph,langchain,ml library
+langgraph/langchain,langchain,ml library
+plotly dash,plotly,data tool
+python pandas,pandas,data tool
+javascript react.js,react,web framework
+visualisation,data visualization,data tool
+visualisations,data visualization,data tool
+scala/akka,scala,language
+java/scala,scala,language
+data driven modelling,data modeling,ml concept
+modelling data,data modeling,ml concept
+impala/phoenix,impala,database
+python fastapi,fastapi,web framework
+python/fastapi,fastapi,web framework
+hpc cluster,hpc,systems
+genomics data,genomics,domain
+genomic analysis,genomics,domain
+genomic data sets,genomics,domain
+redis streams,redis,database
+react. js,react,web framework
+data lake-house,data lake,data tool
+azure data lake,data lake,data tool
+gitlabci,gitlab,devops
+gitlab & gitlab ci,gitlab,devops
+gitlab-ci,gitlab,devops
+pytorch keras,keras,deep learning framework
+akka http,akka,systems
+hive2,hive,data tool
+kubernettes,kubernetes,devops
+kubernetes engine,kubernetes,devops
+kubernetes (gke,kubernetes,devops
+real-time simulation,simulation,ml concept
+numerical simulation,simulation,ml concept
+modeling & simulation,simulation,ml concept
+pandas/r,pandas,data tool
+flask/dash,flask,web framework
+expo/react native,react native,web framework
+react & react native,react native,web framework
+ai/ml models,machine learning,ml concept
+ai/ml evaluation,machine learning,ml concept
+ai/ml tech,machine learning,ml concept
+data structure,data structures,ml concept
+data-structures,data structures,ml concept
+algorithms & data structures,data structures,ml concept
+linear algebra algorithms,linear algebra,ml concept
+numerical linear algebra,linear algebra,ml concept
+embedding vectors,embedding,ml concept
+vector embeddings,embedding,ml concept
+ai embeddings,embedding,ml concept
+sentence-level embeddings,embedding,ml concept
+nlp embeddings,embedding,ml concept
+transformer-based language models,llm,ml concept
+language model libraries,llm,ml concept
+general language modeling,llm,ml concept
+ml/ai modeling,machine learning,ml concept
+ml/dl/ai,machine learning,ml concept
+ai/ml infrastructure tech,machine learning,ml concept
+natural language processing / nlp,nlp,ml concept
+modern natural language processing,nlp,ml concept
+natural language processing/generation,nlp,ml concept
+mapreduce 2,mapreduce,data tool
+elastic mapreduce,mapreduce,data tool
+python 3.12,python,language
+python 3.10,python,language
+python 3.7,python,language
+python 3.4,python,language
+kubeflow/mlflow,kubeflow,ml library
+data-engineering,data engineering,ml concept
+linux/nix,nix,os
+nixos,nix,os
+basic models,modeling,ml concept
+learning algorithm,machine learning,ml concept
+ml/dl algorithms,machine learning,ml concept
+online learning algorithms,machine learning,ml concept
+deep learning ml models,deep learning,ml concept
+deep neural network algorithms,deep learning,ml concept
+machine- and deep learning,deep learning,ml concept
+machine and deep learning techniques,deep learning,ml concept
+deep learning neural network modeling,deep learning,ml concept
+predictive modeling algorithms,predictive modeling,ml concept
+language-model evaluations,llm,ml concept
+small language models,llm,ml concept
+signal or image processing,signal processing,ml concept
+signal processing & analysis,signal processing,ml concept
+digital signals processing,signal processing,ml concept
+kafka streams,kafka,data tool
+scalable learning algorithms,machine learning,ml concept
+statistical learning models,machine learning,ml concept
+statistical programming,machine learning,ml concept
+cuda/opencl,opencl,systems
+amazon aws/ec2,ec2,cloud
+amazon ec2,ec2,cloud
+react.js/redux,redux,web framework
+react+redux,redux,web framework
+pixel reconstruction,3d reconstruction,ml concept
+3d scene reconstruction,3d reconstruction,ml concept
+data science/engineering,data engineering,ml concept
+data engineering stack,data engineering,ml concept
+etls,etl,data tool
+etl software,etl,data tool
+automated etl processes,etl,data tool
+ruby-on-rails,rails,web framework
+rshiny/tableau,tableau,bi tool
+biological data,data,other
+biomedical knowledge graphs,knowledge graph,ml concept
+knowledge graph generation,knowledge graph,ml concept
+knowledge graph representations,knowledge graph,ml concept
+knowledge graph generations,knowledge graph,ml concept
+typescript/node.js,typescript,language
+react/redux/typescript,typescript,language
+node/typescript,typescript,language
+javascript/typescript/node.js,javascript,language
+image/signal processing,signal processing,ml concept
+image & signal processing,signal processing,ml concept
+django framework,django,web framework
+statistical feature extraction,feature extraction,ml concept
+feature detection,feature detection,ml concept
+scala spark,spark,data tool
+language analysis,semantic analysis,ml concept
+linux/unix,linux,os
+linux / unix,linux,os
+linux/unix environments,linux,os
+data/ml,machine learning,ml concept
+ml/rl,machine learning,ml concept
+pytorch/onnx,pytorch,deep learning framework
+python/pytorch,pytorch,deep learning framework
+pytroch,pytorch,deep learning framework
+etl pipeline,etl,data tool
+etl tools,etl,data tool
+etl tooling,etl,data tool
+reinforcement learning from human expression,reinforcement learning,ml concept
+reinforcement learning with human feedback,reinforcement learning,ml concept
+reinforcement learning algorithms,reinforcement learning,ml concept
+api interaction,api,web framework
+api development,api,web framework
+redshift/rds,redshift,database
+redshift etl,redshift,database
+3d rendering,3d,domain
+3d art,3d,domain
+bionformatics tools,bioinformatics,domain
+ros 2,ros,systems
+3d vision,3d vision,ml concept
+graphlab,graph,ml concept
+object graphs,graph,ml concept
+django/python,django,web framework
+python django,django,web framework
+machine / computer vision,computer vision,ml concept
+geometric computer vision,computer vision,ml concept
+geometric computer-vision,computer vision,ml concept
+2d computer vision,computer vision,ml concept
+vision processing algorithms,computer vision,ml concept
+computer vision research,computer vision,ml concept
+dags,dagster,data tool
+aws (eks,aws,cloud
+spacy.io,spacy,ml library
+relational/nosql,nosql,database
+openai apis,openai,ml library
+openai platform,openai,ml library
+openai's apis,openai,ml library
+apache-spark,spark,data tool
+scala/spark,spark,data tool
+real-time reinforcement learning,reinforcement learning,ml concept
+statistical theory,statistical learning theory,ml concept
+embedded software,embedded systems,systems
+embedded programming,embedded systems,systems
+ms sql,sql server,database
+heterogeneous graph neural networks,graph neural networks,ml concept
+graph networks,graph neural networks,ml concept
+sk-learn,scikit-learn,ml library
+data classification,data mining,ml concept
+gpt2,gpt,ml library
+gpt-2,gpt,ml library
+data analytics & analysis,analytics,ml concept
+business analytics,analytics,ml concept
+docker containers,docker,devops
+opengl/glsl,opengl,systems
+traditional 2d/3d computer vision,computer vision,ml concept
+applied computer vision,computer vision,ml concept
+datastax cassandra,cassandra,database
+dbt models,dbt,data tool
+dbt or similar,dbt,data tool
+dbt core,dbt,data tool
+machine learning fundamentals,machine learning,ml concept
+statistical and machine learning techniques,machine learning,ml concept
+machine learning modeling,machine learning,ml concept
+predictive and machine learning models,machine learning,ml concept
+machine learning for extremely large datasets,machine learning,ml concept
+classical machine learning techniques,machine learning,ml concept
+machine learning and modeling,machine learning,ml concept
+experimental machine learning,machine learning,ml concept
+machine learned models,machine learning,ml concept
+statistical machine-learning methods,machine learning,ml concept
+apache druid,druid,data tool
+apache mesos,mesos,data tool
+scaling data tools,database scaling,systems
+combinatorial optimization,optimization,ml concept
+optimization techniques,optimization,ml concept
+optimization theory,optimization,ml concept
+genetic algorithms,optimization,ml concept
+java/jvm,jvm,language
+jvm languages,jvm,language
+lucene/elasticsearch,lucene,database
+predictive and prescriptive analytics,predictive analytics,ml concept
+predictive and/or prescriptive analytics,predictive analytics,ml concept
+predictive analysis,predictive analytics,ml concept
+bayesian tools,bayesian,ml concept
+bayesian modelling,bayesian,ml concept
+bayesian analysis,bayesian,ml concept
+bayesian statistical models,bayesian,ml concept
+apache cassandra,cassandra,database
+statistical data analysis,data analysis,ml concept
+agentic engineering,agentic ai,ml concept
+agentic reasoning,agentic ai,ml concept
+llm platforms,llm,ml concept
+llm-assisted development,llm,ml concept
+llm-based systems,llm,ml concept
+llm-based solutions,llm,ml concept
+llm api integration,llm,ml concept
+llm api tooling frameworks,llm,ml concept
+llm-based applications,llm,ml concept
+multimodal llm integration,llm,ml concept
+ms azure,azure,cloud
+ai/llm workflows,ai/llm,ml concept
+ai/llm integration,ai/llm,ml concept
+ai/llm applications,ai/llm,ml concept
+ai/llm models,ai/llm,ml concept
+azure databricks,databricks,data tool
+html/css,css,language
+html/css/js,css,language
+ansible/puppet,ansible,devops
+transformer architectures,transformers,ml library
+transformer networks,transformers,ml library
+video processing,image processing,ml concept
+image-processing,image processing,ml concept
+real-time video processing,image processing,ml concept
+low-level image processing,image processing,ml concept
+eval design,evals,ml concept
+cnn's,cnn,ml concept
+llm applications,llm,ml concept
+ci-cd,ci/cd,devops
+ci/cd pipelines,ci/cd,devops
+python data stack,python,language
+scientific stack,scientific stack,other
+python scientific computing stack,python,language
+scientific computing stack,scientific stack,other
+video/image processing,image processing,ml concept
+data scientist,data science,ml concept
+data-science,data science,ml concept
+machine learning/data science,data science,ml concept
+data science algorithms,data science,ml concept
+data science/ml,data science,ml concept
+lambda architectures,lambda,cloud
+grpc/connect-rpc,grpc,web framework
+google big query,bigquery,database
+hadoop (hdfs,hadoop,data tool
+typegraphql,graphql,web framework
+spark/databricks,databricks,data tool
+ocr technologies,ocr,ml concept
+nlp tasks,nlp,ml concept
+ml-powered nlp,nlp,ml concept
+nlp/language,nlp,ml concept
+nlp/nlu,nlp,ml concept
+nlp/graphs,nlp,ml concept
+nlp tools,nlp,ml concept
+ml/nlp algorithms,nlp,ml concept
+nlp apis,nlp,ml concept
+statistical nlp,nlp,ml concept
+sql/relational databases,database,database
+relational sql databases,database,database
+ios (swift,ios,os
+aws rds,rds,database
+speech/audio,speech-to-text,ml concept
+scientific python stack,python,language
+regression models,regression,ml concept
+emberjs,ember,web framework
+realtime stream processing,stream processing,data tool
+s3/r2,s3,cloud
+ml/nlp techniques,nlp,ml concept
+natural language (nlp,nlp,ml concept
+distributed data systems,distributed systems,systems
+distributed cluster computing,distributed systems,systems
+distributed architectures,distributed systems,systems
+distributed system architecture,distributed systems,systems
+large data processing / data science,large-scale data processing,data tool
+apache presto,presto,data tool
+ml technologies,ml engineering,ml concept
+emr data,emr,cloud
+medical data / emr,emr,cloud
+ocr (tesseract,ocr,ml concept
+object classification,object detection,ml concept
+object detection models,object detection,ml concept
+image/object recognition,object detection,ml concept
+object detection/classification,object detection,ml concept
+large-scale data handling,large-scale data processing,data tool
+large-scale structured data,large-scale data processing,data tool
+large scale analytics,large-scale data processing,data tool
+large scale data processing frameworks,large-scale data processing,data tool
+data processing frameworks,large-scale data processing,data tool
+large-scale databases,large-scale data processing,data tool
+data science pipelines,data pipeline,data tool
+data engineering/pipelines,data pipeline,data tool
+data processing pipeline,data pipeline,data tool
+ngs data processing pipelines,data pipeline,data tool
+analytics data pipelines,data pipeline,data tool
+regression modeling,regression,ml concept
+local inference,inference,ml concept
+inference engines,inference,ml concept
+inference accelerator,inference,ml concept
+inference latency optimization,inference,ml concept
+inference optimisation,inference,ml concept
+model inference,inference,ml concept
+efficient inference optimization,inference,ml concept
+inference modelling,inference,ml concept
+variational inference,inference,ml concept
+git/github,github,devops
+amazon web services (aws,amazon web services,cloud
+mlops tools,mlops,ml concept
+mlops platform,mlops,ml concept
+bash/shell,bash,language
+data and analytics pipeline,data pipeline,data tool
+statistics pipeline,data pipeline,data tool
+ai technologies,ai,ml concept
+ai tech,ai,ml concept
+artificial intelligence (ai,ai,ml concept
+practical artificial intelligence,ai,ml concept
+concept extractions,information extraction,ml concept
+data extraction,information extraction,ml concept
+taxonomy classification,classification,ml concept
+documents classification,classification,ml concept
+python/node.js,node.js,language
+javascript/nodejs,node.js,language
+"node,js",node.js,language
+node.js/python,node.js,language
+javascript (node.js,node.js,language
+sentence-transformers,transformers,ml library
+transformers/trl,transformers,ml library
+gcp - dataflow,dataflow,data tool
+big data systems,big data,data tool
+algorithms design,algorithm design,ml concept
+algorithmic design,algorithm design,ml concept
+algorithmic work,algorithm design,ml concept
+software / algorithm development,algorithm design,ml concept
+algorithmic solutions,algorithm design,ml concept
+constrained optimization,convex optimization,ml concept
+constraint-based linear optimization,convex optimization,ml concept
+low level optimization,convex optimization,ml concept
+multi-agent patterns,multi-agent systems,ml concept
+multi-agent ai systems,multi-agent systems,ml concept
+agent-based modeling,multi-agent systems,ml concept
+agent-based simulation techniques,multi-agent systems,ml concept
+agent based modelling,multi-agent systems,ml concept
+gpu infrastructure,gpu,systems
+gpu pipelines,gpu,systems
+generative ai model tuning,generative ai,ml concept
+generative technologies,generative ai,ml concept
+large scale generative model training,generative ai,ml concept
+generative model training,generative ai,ml concept
+generative machine learning models,generative ai,ml concept
+generative modeling,generative ai,ml concept
+deep generative models,generative ai,ml concept
+graph database technology,graph database,database
+graph db,graph database,database
+llm usage,llm,ml concept
+llm/ml,llm,ml concept
+llm/rl,llm,ml concept
+llm’s,llm,ml concept
+multi-llm,llm,ml concept
+tools for big data analysis,big data,data tool
+big data clusters,big data,data tool

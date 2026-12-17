@@ -8,7 +8,19 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "duckdb>=2.0.1",
+    "fastembed>=0.10.0",
+    "openai>=3.69.1",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pyarrow>=26.0.1",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
     "streamlit>=1.68.0",
+    "umap-learn>=0.6.0",
 ]
 
 [project.scripts]
@@ -20,6 +32,9 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nbformat>=5.11.1",
     "pytest>=9.2.0",
     "ruff>=0.17.7",
 ]
